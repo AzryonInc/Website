@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#000000"><meta name="robots" content="noindex,follow">
+<script>
+  // Old bookmarks can reach the shared 404 page on static hosting.
+  const legacyPath = location.pathname.toLowerCase().replace(/\/$/, '').replace(/\.html$/, '');
+  const destination = {
+    '/founder': '/hirunheshatha',
+    '/hirun-heshatha': '/hirunheshatha',
+    '/hirunheshatha': '/hirunheshatha',
+    '/subcompanies': '/companies/',
+    '/subsidiaries': '/companies/'
+  }[legacyPath];
+  if (destination && location.pathname !== destination) {
+    location.replace(destination + location.search + location.hash);
+  }
+</script>
+<link rel="icon" href="/azryon-logo.png" type="image/png"><link rel="stylesheet" href="/assets/azryon-consent.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<title>Page Not Found - Azryon</title>
+<link rel="stylesheet" href="/assets/legal.css">
+<link rel="stylesheet" href="/assets/company-menu.css?v=10">
+</head>
+<body>
+<header class="site-header"><div class="nav-wrap"><a class="wordmark" href="/" aria-label="AZRYON home"><img src="/assets/azryon-wordmark.webp" alt="AZRYON" width="2048" height="682"></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav aria-label="Main navigation" class="nav-links" id="primary-navigation">
+        <div class="nav-group nav-si">
+          <div class="si-row">
+            <a class="nav-label si-site" href="https://si.azryon.com/" target="_blank" rel="noopener noreferrer" aria-label="Azryon SI (opens in a new tab)">Azryon SI</a>
+            <button type="button" aria-expanded="false" aria-controls="si-platforms" aria-label="Azryon SI platforms" class="si-toggle"></button>
+          </div>
+          <div class="nav-panel" id="si-platforms">
+            <a href="https://azryonai.com/" target="_blank" rel="noopener noreferrer" aria-label="Azryon AI (opens in a new tab)">Azryon AI</a>
+            <a href="https://agent.azryon.com/" target="_blank" rel="noopener noreferrer" aria-label="Azryon Agent (opens in a new tab)">Azryon Agent</a>
+          </div>
+        </div>
+        <details class="nav-group">
+          <summary class="nav-label">Company</summary>
+          <div class="nav-panel">
+            <a href="/about">Overview</a>
+            <a href="/mission">Mission</a>
+            <a href="/careers">Careers</a>
+            <a href="/updates">Updates</a>
+            <a href="/investors">Investors</a>
+          </div>
+        </details>
+        <a href="/insights">Insights</a>
+        <a href="https://store.azryon.com/" target="_blank" rel="noopener noreferrer" aria-label="Shop at Azryon Store (opens in a new tab)">Shop</a>
+        <a href="/contact">Contact</a>
+      </nav></div></header>
+<main class="page-shell not-found"><span class="code">ERROR / 404</span><h1>Not found.</h1><p>The page you are looking for may have moved, changed its address or no longer exists. Choose a destination below and continue exploring AZRYON.</p><div class="not-found-actions"><a href="/">Return home ↗</a><a href="/companies/">Explore companies ↗</a><a href="/contact">Contact AZRYON ↗</a></div></main>
+<footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="/"><img src="/assets/azryon-wordmark.webp" alt="AZRYON" width="2048" height="682"></a><p class="footer-note">SPACE · SI · ROBOTICS · INVESTMENT</p></div><nav class="footer-links" aria-label="Legal and site links"><a href="/about">Overview</a><a href="/companies/">Companies</a><a href="/contact">Contact</a><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/cookie-policy">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav></div><div class="footer-bottom">© <span id="year"></span> AZRYON LLC. ALL RIGHTS RESERVED.</div></footer>
+
+<div class="az-cookie-banner" id="az-cookie-banner" role="region" aria-label="Cookie and privacy choices" hidden>
+  <p class="az-cookie-banner__eyebrow">Your privacy choices</p>
+  <h2 class="az-cookie-banner__title">Your choice. Your control.</h2>
+  <p class="az-cookie-banner__copy">Essential browser storage remembers your choice. With your permission, AZRYON loads its Google Tag Manager container, which may activate optional analytics or other measurement tags. You can choose essential storage only, or accept optional tags. Read our <a href="/cookie-policy">Cookie Policy</a>.</p>
+  <div class="az-cookie-banner__actions">
+    <button type="button" data-az-cookie-accept>Accept optional</button>
+    <button type="button" data-az-cookie-essential>Essential only</button>
+  </div>
+</div>
+
+<script defer src="/assets/site.js?v=8"></script>
+<script defer src="/assets/azryon-consent.js"></script>
+
+</body>
+</html>

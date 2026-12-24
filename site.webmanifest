@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "AZRYON",
+  "short_name": "AZRYON",
+  "description": "Azryon operates across Space, Super Intelligence, Robotics and Investments, developing innovative technologies to build the future.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "icons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
